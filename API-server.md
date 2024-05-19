@@ -1,0 +1,11 @@
+### API Server
+- **main.py**
+  - **기능**: FastAPI를 사용하여 다양한 API 요청에 대해 응답하는 서버입니다. MongoDB에 연결하여 데이터를 처리합니다.
+  - **Features**: A server that responds to various API requests using FastAPI. Connects to MongoDB to process data.
+  - **API Endpoints**:
+    - **Root (`/`)**: Returns a simple message indicating that the server is running.
+    - **Top 5 News (`/news/{team_id}`)**: Returns the top 5 recent news articles for a specific team ID.
+    - **Top 3 Positive News (`/news/positive/{team_id}`)**: Returns the top 3 positive news articles with sentiment scores above 0.6 for a specific team ID.
+    - **Top 3 Negative News (`/news/negative/{team_id}`)**: Returns the top 3 negative news articles with sentiment scores below -0.6 for a specific team ID.
+    - **SNS Data (`/sns/{team_id}`)**: Returns SNS data for a specific team ID.
+  - **기술 / Technologies**: FastAPI, Python, MongoDB
