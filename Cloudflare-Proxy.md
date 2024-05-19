@@ -1,0 +1,4 @@
+- **worker.js**
+  - **기능**: Cloudflare Worker를 이용하여 HTTP 요청을 중계하는 Proxy 기능을 합니다. GET 요청은 차단하고, POST 요청만 처리합니다.
+  - **Features**: Uses Cloudflare Worker to relay HTTP requests as a proxy. Blocks GET requests and only processes POST requests.
+  - **기술 / Technologies**: JavaScript
